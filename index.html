@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Rupali &amp; Darshit (Satish) — Wedding Invitation | 3rd February 2027</title>
+  <meta name="description" content="You are cordially invited to celebrate the Shubh Vivah of Rupali Khandve &amp; Darshit (Satish) Thakre on Wednesday, 3rd February 2027 at 11:34 AM IST at Orange Green Celebration, Seminary Hills, Nagpur, Maharashtra." />
+
+  <!-- Open Graph / WhatsApp Link Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Rupali &amp; Darshit (Satish) — Wedding Invitation" />
+  <meta property="og:description" content="SHUBH VIVAH • Wednesday, 3rd February 2027 at 11:34 AM IST • Orange Green Celebration, Seminary Hills, Nagpur." />
+  <meta property="og:image" content="assets/og-preview.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Rupali &amp; Darshit (Satish) — Wedding Invitation" />
+  <meta name="twitter:description" content="Wednesday, 3rd February 2027 • Orange Green Celebration, Seminary Hills, Nagpur" />
+  <meta name="theme-color" content="#F6DFDD" />
+
+  <!-- Google Fonts: Great Vibes, Cormorant Garamond, Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <script src="config.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body class="cover-active">
+  <!-- Subtle fine stationery grain -->
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <!-- Gentle floating petals layer (disabled under reduced motion) -->
+  <div class="petals-layer" id="petalsLayer" aria-hidden="true"></div>
+
+  <!-- =========================================================
+       OPENING ENVELOPE / CURTAIN REVEAL
+       ========================================================= -->
+  <section class="cover-overlay" id="coverOverlay" aria-label="Wedding invitation cover">
+    <!-- Parting blush & gold curtain doors -->
+    <div class="curtain-panel curtain-panel--left" aria-hidden="true">
+      <div class="curtain-border-line"></div>
+      <picture>
+        <source srcset="assets/floral-corner.webp" type="image/webp" />
+        <img class="cover-corner cover-corner--tl" src="assets/floral-corner.png" alt="" />
+      </picture>
+    </div>
+    <div class="curtain-panel curtain-panel--right" aria-hidden="true">
+      <div class="curtain-border-line"></div>
+      <picture>
+        <source srcset="assets/floral-corner.webp" type="image/webp" />
+        <img class="cover-corner cover-corner--br" src="assets/floral-corner.png" alt="" />
+      </picture>
+    </div>
+
+    <div class="cover-card">
+      <img
+        src="assets/motif-ganesha.png"
+        alt=""
+        class="cover-ganesha motif-tinted"
+        width="64"
+        height="88"
+        aria-hidden="true"
+      />
+      <p class="cover-invocation" data-bind="invocations.0">|| Shri Ganeshaya Namah ||</p>
+
+      <div class="cover-arch-frame">
+        <div class="cover-seal" aria-hidden="true">
+          <span class="cover-seal-ring"></span>
+          <span class="cover-seal-text" data-bind="monogram">R &amp; D</span>
+        </div>
+
+        <p class="cover-kicker gold-shimmer-text">Shubh Vivah</p>
+        <h1 class="cover-names">
+          <span data-bind="bride.firstName">Rupali</span>
+          <span class="cover-amp">&amp;</span>
+          <span data-bind="groom.firstName">Darshit</span>
+          <span class="cover-nickname">(<span data-bind="groom.nickname">Satish</span>)</span>
+        </h1>
+        <div class="cover-mini-rule" aria-hidden="true"><span></span></div>
+        <p class="cover-date" data-bind="saveTheDate.fullDisplay">Wednesday, 3rd February 2027</p>
+
+        <button type="button" class="btn-gold btn-open" id="openInviteBtn">
+          <span>Open Invitation</span>
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14" /><path d="m12 5 7 7-7 7" />
+          </svg>
+        </button>
+        <p class="cover-hint">Tap to part the veil &amp; enter</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       MAIN INVITATION CONTENT
+       ========================================================= -->
+  <main class="page-wrapper" id="mainContent" tabindex="-1">
+
+    <!-- 1. HERO SECTION (Digital Card Cover) -->
+    <section class="hero" id="home" aria-label="Wedding invitation hero">
+      <header class="hero-top-header reveal-hero">
+        <img
+          src="assets/motif-ganesha.png"
+          alt="Delicate Lord Ganesha emblem"
+          class="hero-ganesha motif-tinted"
+          width="58"
+          height="80"
+        />
+        <div class="hero-invocations">
+          <p data-bind="invocations.0">|| Shri Ganeshaya Namah ||</p>
+          <p data-bind="invocations.1">|| Shri Gayatri Namah ||</p>
+        </div>
+        <p class="hero-headline gold-shimmer-text" data-bind="ceremonyHeadline">
+          SHUBH VIVAH — WEDDING INVITATION
+        </p>
+      </header>
+
+      <!-- Ornate Rajasthani Dome Pavilion (Chhatri / Mandap) -->
+      <div class="hero-stage reveal-hero">
+        <picture>
+          <source srcset="assets/hero-arch.webp" type="image/webp" />
+          <img
+            src="assets/hero-arch.jpg"
+            alt="Ornate cream and gold Rajasthani dome pavilion framed with peach hibiscus flowers and sage green leaves"
+            class="hero-arch-img"
+            width="1080"
+            height="1440"
+          />
+        </picture>
+
+        <div class="hero-overlay-content">
+          <h2 class="hero-couple">
+            <span class="hero-couple-line"><span data-bind="bride.firstName">Rupali</span> <span class="hero-amp">&amp;</span></span>
+            <span class="hero-couple-line" data-bind="groom.firstName">Darshit</span>
+            <span class="hero-couple-nick">(<span data-bind="groom.nickname">Satish</span>)</span>
+          </h2>
+
+          <span class="hero-inner-divider" aria-hidden="true"></span>
+
+          <div class="hero-date-block" aria-label="Wedding date: Wednesday, 3rd February 2027">
+            <span class="hero-dow" data-bind="saveTheDate.dayOfWeek">WEDNESDAY</span>
+            <div class="hero-day-row">
+              <span class="hero-day" data-bind="saveTheDate.dayNumber">3</span><sup class="hero-sup" data-bind="saveTheDate.daySuffix">rd</sup>
+            </div>
+            <span class="hero-month" data-bind="saveTheDate.monthFull">February</span>
+            <span class="hero-year" data-bind="saveTheDate.year">2027</span>
+          </div>
+
+          <p class="hero-city">Nagpur</p>
+        </div>
+      </div>
+
+      <!-- Live Countdown Timer inside Hero -->
+      <div class="hero-countdown reveal-hero" id="countdown" aria-label="Countdown to the wedding ceremony">
+        <p class="hero-countdown-eyebrow">Counting Down to Vivah Muhurat</p>
+        <div class="countdown-grid" id="countdownGrid" role="timer" aria-live="off">
+          <div class="countdown-unit">
+            <span class="countdown-num" id="cdDays">--</span>
+            <span class="countdown-label">Days</span>
+          </div>
+          <span class="countdown-sep" aria-hidden="true">:</span>
+          <div class="countdown-unit">
+            <span class="countdown-num" id="cdHours">--</span>
+            <span class="countdown-label">Hours</span>
+          </div>
+          <span class="countdown-sep" aria-hidden="true">:</span>
+          <div class="countdown-unit">
+            <span class="countdown-num" id="cdMins">--</span>
+            <span class="countdown-label">Minutes</span>
+          </div>
+          <span class="countdown-sep" aria-hidden="true">:</span>
+          <div class="countdown-unit">
+            <span class="countdown-num" id="cdSecs">--</span>
+            <span class="countdown-label">Seconds</span>
+          </div>
+        </div>
+        <p class="countdown-caption" id="countdownCaption">Wednesday, 3rd February 2027 &bull; 11:34 AM IST</p>
+      </div>
+
+      <a href="#couple" class="scroll-cue" aria-label="Scroll to the couple section">
+        <span class="scroll-cue-line"></span>
+        <span class="scroll-cue-label">Scroll to explore</span>
+      </a>
+    </section>
+
+    <!-- 2. THE COUPLE SECTION (Portrait + Bride & Groom + Hastamilap + Blessing Quote) -->
+    <section class="couple-section" id="couple" aria-label="The couple">
+      <!-- Arched Couple Portrait Spotlight -->
+      <div class="photo-spotlight-wrap reveal">
+        <p class="section-eyebrow">Celebrating Our Union</p>
+        <h2 class="section-title-script">The Couple</h2>
+
+        <div class="arched-photo-frame">
+          <div class="arched-photo-inner">
+            <picture>
+              <source srcset="assets/couple-photo.webp" type="image/webp" />
+              <img
+                src="assets/couple-photo.jpg"
+                alt="Engagement portrait of Rupali and Darshit (Satish) seated beneath a floral arch"
+                class="couple-photo-img"
+                width="1200"
+                height="1055"
+                loading="eager"
+              />
+            </picture>
+          </div>
+          <span class="frame-ornament frame-ornament--bottom" aria-hidden="true"></span>
+        </div>
+
+        <p class="photo-script-caption gold-shimmer-text" data-bind="couplePhotoCaption">Better Together</p>
+        <p class="photo-names-sub">Rupali Khandve &amp; Darshit (Satish) Thakre</p>
+      </div>
+
+      <!-- Bride & Groom Die-Cut Stationery Card with Hastamilap -->
+      <article class="diecut-card diecut-card--couple reveal">
+        <picture>
+          <source srcset="assets/floral-corner.webp" type="image/webp" />
+          <img class="card-floral-tl" src="assets/floral-corner.png" alt="" aria-hidden="true" />
+        </picture>
+        <picture>
+          <source srcset="assets/floral-corner.webp" type="image/webp" />
+          <img class="card-floral-br" src="assets/floral-corner.png" alt="" aria-hidden="true" />
+        </picture>
+
+        <div class="diecut-inner">
+          <p class="section-eyebrow">With Blessings of Our Families</p>
+
+          <div class="gold-divider" aria-hidden="true">
+            <span class="gold-divider-diamond"></span>
+          </div>
+
+          <!-- Bride -->
+          <div class="person-block">
+            <p class="person-tag">|| <span data-bind="bride.label">Bride</span> ||</p>
+            <h3 class="person-first" data-bind="bride.firstName">Rupali</h3>
+            <p class="person-relation" data-bind="bride.parentsLabel">Daughter of</p>
+            <p class="person-parents" data-bind="bride.parents">Mrs. Archana &amp; Mr. Arun Khandve</p>
+            <p class="person-city" data-bind="bride.residence">Old Futala, Nagpur</p>
+          </div>
+
+          <!-- Centerpiece Hastamilap (Holding Hands) Illustration -->
+          <figure class="hands-wrap" aria-label="Traditional Hastamilap holding hands illustration">
+            <img src="assets/motif-hands.png" alt="Traditional Hastamilap holding hands line art" class="motif-hands motif-tinted" />
+            <figcaption class="hands-caption">Hastamilap</figcaption>
+          </figure>
+
+          <!-- Groom -->
+          <div class="person-block">
+            <p class="person-tag">|| <span data-bind="groom.label">Groom</span> ||</p>
+            <h3 class="person-first">
+              <span data-bind="groom.firstName">Darshit</span>
+              <span class="person-nickname">(<span data-bind="groom.nickname">Satish</span>)</span>
+            </h3>
+            <p class="person-relation" data-bind="groom.parentsLabel">Son of</p>
+            <p class="person-parents" data-bind="groom.parents">Mrs. Kamal &amp; Mr. Rambhau Thakre</p>
+            <p class="person-city" data-bind="groom.residence">Rameshwari, Nagpur</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- Blessing Quote Banner -->
+      <div class="blessing-banner reveal" role="region" aria-label="Saptapadi blessing quote">
+        <span class="blessing-banner-mark" aria-hidden="true">&ldquo;</span>
+        <blockquote class="blessing-quote" data-bind="blessingQuote">
+          With the seven sacred steps of Saptapadi uniting two souls for seven lifetimes, the newlyweds eagerly await your presence and heartfelt blessings.
+        </blockquote>
+        <div class="blessing-banner-rule" aria-hidden="true"><span></span></div>
+      </div>
+    </section>
+
+    <!-- 3. WEDDING EVENTS SCHEDULE (Interactive Cards + Kalash & Swastik) -->
+    <section class="stationery-section" id="events" aria-label="Wedding events schedule">
+      <article class="diecut-card diecut-card--events reveal">
+        <picture>
+          <source srcset="assets/floral-corner.webp" type="image/webp" />
+          <img class="card-floral-tr" src="assets/floral-corner.png" alt="" aria-hidden="true" />
+        </picture>
+        <picture>
+          <source srcset="assets/floral-corner.webp" type="image/webp" />
+          <img class="card-floral-bl" src="assets/floral-corner.png" alt="" aria-hidden="true" />
+        </picture>
+
+        <div class="diecut-inner">
+          <!-- Traditional Kalash with Swastik Ornament -->
+          <div class="kalash-wrap" aria-hidden="true">
+            <img src="assets/motif-kalash.png" alt="Traditional Kalash with Swastik ornament" class="motif-kalash motif-tinted" />
+          </div>
+
+          <p class="section-eyebrow">Save the Dates</p>
+          <h2 class="section-title-script">Wedding Events</h2>
+
+          <div class="events-list" id="eventsList">
+            <!-- Event 1 fallback (also hydrated dynamically from config.js) -->
+            <div class="event-item" id="event-mandap-pujan">
+              <div class="event-top-row">
+                <span class="event-num">01</span>
+                <span class="event-badge">Pre-Wedding Ritual</span>
+              </div>
+              <h3 class="event-title">Mandap Pujan</h3>
+              <ul class="event-meta">
+                <li><strong>Date:</strong> Sunday, 31st January 2027</li>
+                <li><strong>Time:</strong> 10:00 AM</li>
+                <li><strong>Venue:</strong> At Our Residence</li>
+              </ul>
+              <div class="event-actions">
+                <button type="button" class="btn-chip" data-ics-id="mandap-pujan">Save the Date (.ics)</button>
+                <a href="https://maps.app.goo.gl/Kp8GXCsMqZUFkUtH6?g_st=aw" target="_blank" rel="noopener noreferrer" class="btn-chip">Residence Pin</a>
+              </div>
+            </div>
+
+            <!-- Event 2 fallback -->
+            <div class="event-item event-item--featured" id="event-vivah-muhurat">
+              <div class="event-top-row">
+                <span class="event-num">02</span>
+                <span class="event-badge">Auspicious Muhurat</span>
+              </div>
+              <h3 class="event-title">Wedding Ceremony (Vivah Muhurat)</h3>
+              <p class="event-tithi">Paush Krishna Paksha 12 (Dwadashi)</p>
+              <ul class="event-meta">
+                <li><strong>Date:</strong> Wednesday, 3rd February 2027</li>
+                <li><strong>Time:</strong> 11:34 AM (Auspicious Ghati Muhurat)</li>
+                <li><strong>Venue:</strong> Orange Green Celebration, Seminary Hills, Nagpur</li>
+              </ul>
+              <div class="event-actions">
+                <button type="button" class="btn-chip" data-ics-id="vivah-muhurat">Save the Date (.ics)</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- 4. WEDDING VENUE & DIRECTIONS -->
+    <section class="venue-section" id="venue" aria-label="Wedding venue and directions">
+      <div class="venue-card reveal">
+        <p class="section-eyebrow">Celebration Location</p>
+        <h2 class="section-title-script">Venue &amp; Directions</h2>
+
+        <div class="gold-divider" aria-hidden="true">
+          <span class="gold-divider-diamond"></span>
+        </div>
+
+        <h3 class="venue-name" data-bind="venue.name">Orange Green Celebration</h3>
+        <p class="venue-address">
+          <span data-bind="venue.addressLine1">Old Katol Naka Square (Juna Katol Naka Chowk),</span><br />
+          <span data-bind="venue.addressLine2">Seminary Hills, Nagpur, Maharashtra</span>
+        </p>
+
+        <div class="map-frame-wrap">
+          <iframe
+            id="venueMapEmbed"
+            title="Google Map showing Orange Green Celebration, Seminary Hills, Nagpur"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://maps.google.com/maps?q=Orange%20Green%20Celebration%20Old%20Katol%20Naka%20Square%20Seminary%20Hills%20Nagpur%20Maharashtra&t=&z=15&ie=UTF8&iwloc=&output=embed"
+          ></iframe>
+        </div>
+
+        <div class="venue-actions">
+          <a
+            id="venueDirectionsBtn"
+            href="https://www.google.com/maps/search/?api=1&query=Orange+Green+Celebration+Seminary+Hills+Nagpur+Maharashtra"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-gold btn-gold--lg"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+            <span>Get Directions</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. RSVP & BLESSINGS GUESTBOOK WALL -->
+    <section class="rsvp-section" id="rsvp" aria-label="RSVP and blessings guestbook">
+      <div class="rsvp-card reveal">
+        <p class="section-eyebrow">Kindly Respond</p>
+        <h2 class="section-title-script">RSVP &amp; Blessings</h2>
+        <p class="rsvp-intro">
+          Your presence and heartfelt wishes mean the world to our families. Confirm your attendance and leave a blessing for the couple.
+        </p>
+
+        <form class="rsvp-form" id="rsvpForm" novalidate>
+          <div class="form-group">
+            <label for="guestName">Full Name</label>
+            <input type="text" id="guestName" name="guestName" placeholder="e.g. Rajesh Deshmukh" required autocomplete="name" />
+          </div>
+
+          <div class="form-group">
+            <span class="field-label">Will you be attending?</span>
+            <div class="attendance-toggle" role="radiogroup" aria-label="Attendance confirmation">
+              <label class="toggle-pill">
+                <input type="radio" name="attending" value="yes" checked />
+                <span>Joyfully Attending</span>
+              </label>
+              <label class="toggle-pill">
+                <input type="radio" name="attending" value="no" />
+                <span>Sending Blessings</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="form-group" id="guestCountGroup">
+            <label for="guestCount">Number of Guests</label>
+            <div class="stepper">
+              <button type="button" class="stepper-btn" id="guestDec" aria-label="Decrease guests">&minus;</button>
+              <input type="number" id="guestCount" name="guestCount" value="2" min="1" max="15" readonly aria-live="polite" />
+              <button type="button" class="stepper-btn" id="guestInc" aria-label="Increase guests">+</button>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="guestWish">Blessing Message <span class="opt">(optional)</span></label>
+            <textarea id="guestWish" name="guestWish" rows="3" placeholder="Write a warm blessing for Rupali &amp; Darshit (Satish)..."></textarea>
+          </div>
+
+          <p class="form-error" id="formError" role="alert" hidden></p>
+
+          <div class="rsvp-btn-row">
+            <button type="submit" class="btn-primary">
+              <span>Post Blessing &amp; RSVP</span>
+            </button>
+            <button type="button" class="btn-secondary" id="whatsappRsvpBtn">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z" />
+              </svg>
+              <span>Send on WhatsApp</span>
+            </button>
+          </div>
+        </form>
+
+        <div class="rsvp-confirmation" id="rsvpConfirmation" hidden>
+          <div class="confirm-icon" aria-hidden="true">&#10003;</div>
+          <h3>Thank you for your blessings!</h3>
+          <p id="confirmSummary"></p>
+          <button type="button" class="btn-ghost" id="editRsvpBtn">Update response or add another</button>
+        </div>
+
+        <div class="wishes-board" id="wishesBoard">
+          <h3 class="wishes-heading">Blessings Wall</h3>
+          <p class="wishes-empty" id="wishesEmpty">
+            Be the first to leave a heartfelt blessing for Rupali &amp; Darshit (Satish) above.
+          </p>
+          <ul class="wishes-list" id="wishesList" hidden></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. FOOTER -->
+    <footer class="site-footer">
+      <div class="footer-monogram gold-shimmer-border" aria-hidden="true">R &amp; D</div>
+      <p class="footer-signoff" data-bind="footer.signOff">With love &amp; heartfelt blessings,</p>
+      <p class="footer-families" data-bind="footer.families">The Khandve &amp; Thakre Families</p>
+      <p class="footer-date" data-bind="footer.dateLine">Wednesday, 3rd February 2027 &bull; Nagpur</p>
+
+      <div class="footer-actions">
+        <button type="button" class="btn-gold" id="shareWhatsappBtn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z" />
+          </svg>
+          <span>Share on WhatsApp</span>
+        </button>
+        <div class="footer-secondary-actions">
+          <button type="button" class="btn-ghost" id="copyLinkBtn">Copy Link</button>
+          <span class="dot-sep" aria-hidden="true">&bull;</span>
+          <button type="button" class="btn-ghost" id="replayCoverBtn">View Cover</button>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Minimal Floating Navigation Pill (with inline share & music controls) -->
+  <nav class="floating-nav" id="floatingNav" aria-label="Invitation sections">
+    <a href="#home" data-section="home" class="is-active">Home</a>
+    <a href="#couple" data-section="couple">Couple</a>
+    <a href="#events" data-section="events">Events</a>
+    <a href="#venue" data-section="venue">Venue</a>
+    <a href="#rsvp" data-section="rsvp">RSVP</a>
+    <span class="nav-divider" aria-hidden="true"></span>
+    <button
+      type="button"
+      class="nav-icon-btn"
+      id="quickShareBtn"
+      aria-label="Share invitation on WhatsApp"
+      title="Share on WhatsApp"
+    >
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="18" cy="5" r="3" />
+        <circle cx="6" cy="12" r="3" />
+        <circle cx="18" cy="19" r="3" />
+        <line x1="8.59" x2="15.42" y1="13.51" y2="17.49" />
+        <line x1="15.41" x2="8.59" y1="6.51" y2="10.49" />
+      </svg>
+    </button>
+    <button
+      type="button"
+      class="nav-icon-btn nav-audio-btn"
+      id="audioToggle"
+      aria-label="Play gentle instrumental wedding music"
+      aria-pressed="false"
+      title="Toggle ambient music (muted by default)"
+    >
+      <svg class="icon-sound-off" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M11 5 6 9H2v6h4l5 4V5Z" />
+        <line x1="22" x2="16" y1="9" y2="15" />
+        <line x1="16" x2="22" y1="9" y2="15" />
+      </svg>
+      <svg class="icon-sound-on" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M11 5 6 9H2v6h4l5 4V5Z" />
+        <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+      </svg>
+    </button>
+  </nav>
+
+  <!-- Subtle Toast Feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
